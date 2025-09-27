@@ -1,0 +1,10 @@
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\HojadeTrabajo\HojadeTrabajo\bin\Debug\HojadeTrabajo.exe.config
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\HojadeTrabajo\HojadeTrabajo\obj\Debug\HojadeTrabajo.csprojResolveAssemblyReference.cache
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\HojadeTrabajo\HojadeTrabajo\obj\Debug\HojadeTrabajo.Portada.resources
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\HojadeTrabajo\HojadeTrabajo\obj\Debug\HojadeTrabajo.HDT.resources
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\HojadeTrabajo\HojadeTrabajo\obj\Debug\HojadeTrabajo.Properties.Resources.resources
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\HojadeTrabajo\HojadeTrabajo\obj\Debug\HojadeTrabajo.csproj.GenerateResource.Cache
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\HojadeTrabajo\HojadeTrabajo\bin\Debug\HojadeTrabajo.exe
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\HojadeTrabajo\HojadeTrabajo\bin\Debug\HojadeTrabajo.pdb
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\HojadeTrabajo\HojadeTrabajo\obj\Debug\HojadeTrabajo.exe
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\HojadeTrabajo\HojadeTrabajo\obj\Debug\HojadeTrabajo.pdb

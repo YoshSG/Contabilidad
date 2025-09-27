@@ -1,0 +1,11 @@
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\BalanceGeneral\BalanceGeneral\bin\Debug\BalanceGeneral.exe.config
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\BalanceGeneral\BalanceGeneral\bin\Debug\BalanceGeneral.exe
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\BalanceGeneral\BalanceGeneral\bin\Debug\BalanceGeneral.pdb
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\BalanceGeneral\BalanceGeneral\obj\Debug\BalanceGeneral.csprojResolveAssemblyReference.cache
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\BalanceGeneral\BalanceGeneral\obj\Debug\BalanceGeneral.Form1.resources
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\BalanceGeneral\BalanceGeneral\obj\Debug\BalanceGeneral.Properties.Resources.resources
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\BalanceGeneral\BalanceGeneral\obj\Debug\BalanceGeneral.csproj.GenerateResource.Cache
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\BalanceGeneral\BalanceGeneral\obj\Debug\BalanceGeneral.exe
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\BalanceGeneral\BalanceGeneral\obj\Debug\BalanceGeneral.pdb
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\BalanceGeneral\BalanceGeneral\obj\Debug\BalanceGeneral.Form2.resources
+C:\Users\fulla\OneDrive\Documents\Contabilidad\Proyecto\BalanceGeneral\BalanceGeneral\obj\Debug\BalanceGeneral.Form3.resources
